@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "La Primavera · Respuesta y Monitoreo",
+    "slug": "bosque-primavera",
+    "scheme": "laprimavera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "mx.laprimavera.respuesta",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Usamos tu ubicación para registrar incidentes y mostrar tu posición en el mapa operativo.",
+        "NSCameraUsageDescription": "Usamos la cámara para adjuntar evidencia fotográfica a los incidentes.",
+        "NSPhotoLibraryUsageDescription": "Usamos tu galería para adjuntar evidencia a los incidentes."
+      }
+    },
+    "android": {
+      "package": "mx.laprimavera.respuesta",
+      "adaptiveIcon": {
+        "backgroundColor": "#1F5A43",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "CAMERA"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        { "locationWhenInUsePermission": "Usamos tu ubicación para registrar incidentes y mostrar tu posición en el mapa operativo." }
+      ],
+      [
+        "expo-image-picker",
+        { "cameraPermission": "Usamos la cámara para adjuntar evidencia fotográfica a los incidentes." }
+      ]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}
